@@ -1,0 +1,9 @@
+env_level: 1
+storage_path: "./storage/rentsystem.db"
+timeout: 5s
+grpc:
+  host: "127.0.0.1"
+  port: 44044
+http:
+  host: "127.0.0.1"
+  port: 8080
